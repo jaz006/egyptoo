@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover the Land of Civilization | Egypt</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text x=%225%22 y=%2280%22 font-size=%2280%22>𓂀</text></svg>">
+  <link rel="shortcut icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri&family=Cairo:wght@400;600&family=Cinzel:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a class="logo" href="index.html">EGYPT</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="cairo.html">Cairo &amp; Giza</a></li>
+          <li><a href="luxor.html">Luxor</a></li>
+          <li><a href="aswan.html">Aswan</a></li>
+          <li><a href="alex.html">Alexandria</a></li>
+          <li><a href="sinai.html">South Sinai</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero full" style="--bg:url('../images/home-hero.jpg')">
+      <div class="particles" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow">DISCOVER THE LAND OF PHARAOHS</p>
+        <div class="cartouche" style="margin-top:20px">
+          <h1>EGYPT</h1>
+        </div>
+        <p class="subtitle">Where Ancient Wonders Meet Timeless Beauty</p>
+        <div class="btn-row"><a class="btn" id="enter-egypt" href="cairo.html">ENTER EGYPT</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Egypt: a journey through thousands of years of civilization.</p>
+  </footer>
+  <div class="side-actions">
+    <button class="fab" id="contact-open" aria-label="Contact us" aria-haspopup="dialog">✉</button>
+    <a class="fab" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+      aria-label="Facebook">f</a><a class="fab" href="https://www.instagram.com/" target="_blank"
+      rel="noopener noreferrer" aria-label="Instagram">IG</a><a class="fab" href="https://www.youtube.com/"
+      target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+    <button class="fab" id="music-toggle" aria-label="Play music" aria-pressed="false">♪̸</button>
+  </div>
+  <div class="modal-backdrop" id="contact-modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <button class="modal-close" aria-label="Close contact form">×</button>
+      <h2 id="contact-title">Contact us</h2>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" required autocomplete="name"><span
+            class="error" id="name-error"></span></div>
+        <div class="field"><label for="email">Email address</label><input id="email" type="email" required
+            autocomplete="email"><span class="error" id="email-error"></span></div>
+        <div class="field"><label for="subject">Subject</label><input id="subject" required><span class="error"
+            id="subject-error"></span></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" rows="4" required></textarea><span
+            class="error" id="message-error"></span></div>
+        <button class="btn" type="submit">SEND MESSAGE</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <audio id="background-music" src="audio/Dalida_Helwa-Ya-Baladi.mp3" loop preload="auto"></audio>
+  <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>
